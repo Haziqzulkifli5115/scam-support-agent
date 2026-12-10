@@ -39,7 +39,11 @@ Designed only: see the [improvement plan](docs/improvement_plan.md).
 
 ## Demo video
 
-<!-- paste the GitHub video link here, on its own line -->
+
+
+https://github.com/user-attachments/assets/d43f52f8-de21-42aa-ba2f-f415f5f2facb
+
+
 
 ## Architecture
 
